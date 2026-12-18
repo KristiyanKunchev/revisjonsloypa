@@ -5,6 +5,8 @@ order the ISAs describe it: **understanding → risk assessment → response →
 Each step is built on the client's own data and on the result of the step before, so the procedures it
 recommends follow *this* client's risks rather than a generic checklist.
 
+**Live demo:** [journalentrytestersaftisa240.streamlit.app](https://journalentrytestersaftisa240.streamlit.app)
+
 > The public demo uses a fictional client. **Never upload real client data to a public deployment.**
 
 ![Start page](screenshots/1_start.jpg)
